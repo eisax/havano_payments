@@ -4,6 +4,8 @@ from odoo import http, _
 from odoo.http import request
 from odoo.addons.havano_payments.models.paynow_client import PaynowClient
 
+import utils.transport
+import utils.session
 _logger = logging.getLogger(__name__)
 
 class HavanoPaymentsController(http.Controller):
